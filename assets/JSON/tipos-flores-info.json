@@ -1,0 +1,1490 @@
+[
+  {
+    "tipo": "orquidea",
+    "titulo": "ORQUÍDEAS",
+    "subtitulo": "Orquídeas: beleza e sofisticação que atravessam gerações",
+    "imagemPrincipal": "./src/Orquidea.png",
+    "resumo": "As orquídeas estão entre as flores mais admiradas do mundo. Símbolo de elegância e delicadeza, elas conquistaram diferentes culturas ao longo da história, sempre associadas ao amor, ao respeito e à sofisticação. Sua presença transforma qualquer ambiente em um espaço mais acolhedor e refinado.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "História",
+        "paragrafos": [
+          {
+            "texto": "O significado das orquídeas",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Desde a Antiguidade, as orquídeas são vistas como flores raras e preciosas.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Na Grécia, eram associadas à força e à fertilidade. Já no Oriente, simbolizam pureza e perfeição.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Hoje, continuam sendo a escolha ideal para expressar sentimentos profundos e valorizar momentos especiais.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Características e Variedades",
+        "paragrafos": [
+          {
+            "texto": "As <b>orquídeas</b> estão entre as flores mais admiradas do mundo, conhecidas por sua <b>beleza exótica, delicadeza e variedade impressionante</b>. Pertencentes à família <i>Orchidaceae</i>, elas formam um dos maiores grupos do reino vegetal, com mais de <b>35 mil espécies naturais e milhares de híbridos criados em laboratório.</b>",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Essa diversidade faz com que exista uma orquídea perfeita para cada gosto, ambiente e estilo de cultivo.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "As orquídeas se destacam por suas flores simétricas e elegantes, com o labelo — pétala central — atraindo polinizadores como abelhas e borboletas.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Elas podem crescer sobre árvores (epífitas), no solo (terrestres) ou em rochas (rupícolas), demonstrando uma notável capacidade de adaptação a diferentes ambientes, especialmente nas regiões tropicais.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Características únicas",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Uma das marcas registradas das orquídeas é o formato de suas flores — simétricas, elegantes e com pétalas delicadas. A pétala central, chamada labelo, é o destaque da flor e funciona como um convite aos polinizadores, como abelhas e borboletas.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Muitas espécies são epífitas, ou seja, crescem sobre árvores, absorvendo nutrientes da umidade e do ar, sem prejudicar o hospedeiro. Outras podem ser terrestres, crescendo diretamente no solo, ou rupícolas, fixadas em rochas.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Graças a essa incrível capacidade de adaptação, as orquídeas estão presentes em quase todos os continentes, principalmente nas regiões tropicais.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Variedades mais conhecidas",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Entre tantas espécies, algumas se destacam pela beleza e popularidade:",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Phalaenopsis (Orquídea-borboleta):</b> flores grandes e duradouras, em diversas cores, perfeitas para ambientes internos.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Cattleya:</b> chamada de “rainha das orquídeas”, é famosa pelo perfume marcante e pela exuberância das flores.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Dendrobium:</b> possui caules longos e flores delicadas, ideais para quem busca elegância e leveza.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Oncidium (Chuva-de-ouro):</b> com pequenas flores amarelas, traz alegria e brilho ao ambiente.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Vanda:</b> impressiona por suas cores vibrantes e raízes aéreas decorativas.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Símbolo de elegância e harmonia",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Mais do que uma simples flor, a orquídea é um símbolo de amor, beleza e perfeição. Sua presença transforma qualquer espaço, transmitindo sofisticação e equilíbrio natural.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Ter uma orquídea é ter um pedacinho da natureza dentro de casa — um lembrete diário de que a verdadeira beleza está nos detalhes.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "🌿 Cuidados essenciais com sua orquídea",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Cuidar de uma orquídea é mais simples do que parece — basta entender suas necessidades e respeitar o ritmo da natureza. Com alguns cuidados básicos, é possível mantê-las saudáveis, floridas e lindas o ano todo.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "💧 1. Rega na medida certa",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "As orquídeas não gostam de excesso de água. O ideal é regar duas a três vezes por semana, sempre que o substrato estiver quase seco.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Evite deixar água acumulada no pratinho, pois isso pode causar o apodrecimento das raízes. Dê preferência à rega pela manhã, para que a planta tenha o dia inteiro para secar.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "☀️ 2. Luz e temperatura",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Essas flores amam luz indireta e suave. Coloque-as próximas a janelas bem iluminadas, mas evite o sol direto nas horas mais quentes, que pode queimar as folhas.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "O ambiente ideal é claro, arejado e com temperatura entre 18°C e 28°C.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "🌬️ 3. Ventilação e umidade",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "As orquídeas gostam de ar fresco e úmido. Ambientes fechados e abafados dificultam sua respiração e favorecem fungos.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Se o ar estiver muito seco, borrife água ao redor (nunca diretamente nas flores) ou coloque um recipiente com água próximo à planta.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "🌱 4. Substrato e adubação",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "O substrato deve permitir boa drenagem e ventilação das raízes. Misturas com casca de pinus, fibra de coco e carvão vegetal são ótimas opções.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "A adubação pode ser feita a cada 15 dias, com fertilizantes próprios para orquídeas, seguindo a dosagem recomendada na embalagem.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "✂️ 5. Poda e manutenção",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Após a floração, corte apenas a haste floral seca, sem remover folhas ou raízes saudáveis.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Limpe sempre as folhas com pano úmido e evite produtos químicos. Essa simples rotina ajuda a prevenir pragas e mantém a orquídea sempre viçosa.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "💫 Dica extra:",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "As orquídeas são sensíveis, mas muito resilientes. Com luz, amor e paciência, elas recompensam o cuidado com flores que duram semanas e encantam qualquer ambiente.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "buquê",
+    "titulo": "BUQUÊS",
+    "subtitulo": "A arte de presentear com flores, reunindo o melhor da estação.",
+    "imagemPrincipal": "./src/flores/Tipos/buques/angelicas/01buque_angelicas_20_hastes_para-presente_240.webp",
+    "resumo": "O buquê é a forma mais clássica e romântica de presentear. Seja para celebrar uma data especial, demonstrar afeto ou apenas para alegrar o dia de alguém, um buquê é sempre a escolha perfeita, combinando cores, texturas e significados.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "História",
+        "paragrafos": [
+          {
+            "texto": "A tradição do buquê de flores",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A arte de presentear com buquês remonta à Antiguidade, onde eram usados como amuletos e presentes nupciais. Na Era Vitoriana, os buquês ganharam um código secreto, onde cada flor e cor transmitia uma mensagem específica, permitindo a comunicação de sentimentos que não podiam ser ditos em voz alta.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "Hoje, o buquê representa a celebração e a beleza instantânea, sendo o item essencial em casamentos, aniversários e gestos de carinho.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Tipos e Ocasiões",
+        "paragrafos": [
+          {
+            "texto": "Buquês para cada momento",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Existem buquês para todas as ocasiões e estilos. Eles podem ser compostos por uma única espécie (buquê monocromático) ou por um mix de flores da estação, trazendo harmonia e contraste.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Romântico:</b> Geralmente composto por Rosas Vermelhas ou Rosas em tons suaves, simbolizando amor e paixão.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Alegre:</b> Mix de cores vibrantes, com Girassóis, Gérberas e Margaridas, perfeito para celebrar amizade e alegria.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Clássico:</b> Composições em branco e verde, utilizando Lírios e flores nobres, ideais para eventos formais e demonstrações de respeito.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "💐 Mantenha seu buquê radiante",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Para prolongar a vida do seu buquê, siga estas dicas simples:",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Troque a água diariamente:</b> Use água fresca e limpa, e adicione o sachê de conservante (se fornecido).",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Corte as hastes na diagonal:</b> Use uma tesoura afiada para cortar cerca de 2 cm das hastes, em ângulo, para melhor absorção de água.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Local fresco:</b> Mantenha o buquê longe de luz solar direta, correntes de ar e frutas maduras.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "rosa",
+    "titulo": "ROSAS",
+    "subtitulo": "Rosas: o clássico atemporal que fala a língua do coração.",
+    "imagemPrincipal": "./src/flores/Especies/rosas/vermelhas/01.webp",
+    "resumo": "A rosa é, inquestionavelmente, a rainha das flores. Símbolo universal de amor, paixão e beleza, ela carrega consigo séculos de história e significado, tornando-se a escolha perfeita para expressar os mais profundos sentimentos.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado e Cores",
+        "paragrafos": [
+          {
+            "texto": "A mensagem de cada rosa",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "As rosas são famosas por sua 'linguagem secreta', onde a cor define a mensagem:",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Vermelha:</b> Amor intenso e paixão.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Branca:</b> Pureza, paz e inocência.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Rosa:</b> Carinho, gratidão e admiração.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Amarela:</b> Amizade e alegria.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Tipos de Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Variedades mais populares",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Existem milhares de variedades, mas as mais comuns incluem as Rosas Híbridas de Chá (com longas hastes) e as Rosas Miniatura, perfeitas para vasos.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "🌹 Prolongando a vida das rosas",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Para que suas rosas durem mais, corte as hastes na diagonal, remova as folhas que ficariam submersas na água e troque a água do vaso a cada dois dias.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "margaridas",
+    "titulo": "MARGARIDAS",
+    "subtitulo": "Margaridas: a simplicidade que encanta e a beleza que irradia alegria.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "Com sua aparência singela e pétalas brancas, a margarida é o símbolo da inocência, da pureza e do amor leal. Sua presença em um arranjo traz uma sensação imediata de paz e felicidade simples.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado",
+        "paragrafos": [
+          {
+            "texto": "O encanto da Margarida",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Na linguagem das flores, a margarida está associada à juventude, ao amor puro e à esperança. É a flor ideal para presentear amigos e para celebrar inícios e novos caminhos.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Características",
+        "paragrafos": [
+          {
+            "texto": "A Margarida é simples e resistente",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Pertencente à família Asteraceae, a margarida (geralmente a *Leucanthemum vulgare*) possui o centro amarelo cercado por pétalas brancas. É uma flor resiliente, que se adapta facilmente a diferentes climas.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "☀️ Cuidados com Margaridas",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Margaridas amam o sol! Mantenha-as em um local bem iluminado e garanta que o solo esteja sempre úmido, mas não encharcado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "girassois",
+    "titulo": "GIRASSÓIS",
+    "subtitulo": "Girassóis: a flor que segue a luz, trazendo energia e felicidade.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "O girassol é a personificação da alegria e da vitalidade. Com suas cores vibrantes e sua característica de seguir o sol (heliotropismo), ele simboliza a felicidade, a lealdade e a energia positiva.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado e Simbologia",
+        "paragrafos": [
+          {
+            "texto": "A busca pela felicidade",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Os girassóis simbolizam a busca incessante pela luz e pela felicidade. Presentear com girassóis é desejar sucesso, longevidade e muita energia.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Características",
+        "paragrafos": [
+          {
+            "texto": "A flor que segue o sol",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Pertencente ao gênero *Helianthus*, o girassol é famoso pelo seu caule forte e por sua grande flor amarela. A cabeça da flor pode ter centenas de sementes, e o heliotropismo é a característica de virar-se na direção do sol.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "☀️ Girassóis e muita luz",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Para cultivá-los em vaso, garanta que recebam muitas horas de sol direto e água farta, pois são plantas que consomem bastante umidade.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "tulipas",
+    "titulo": "TULIPAS",
+    "subtitulo": "Tulipas: sofisticação e mistério vindos do Oriente.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "Originária da Turquia, a tulipa se tornou um ícone da Holanda e da sofisticação. Sua forma elegante e suas cores vibrantes a tornam uma das flores mais desejadas para expressar amor e admiração.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "História e Significado",
+        "paragrafos": [
+          {
+            "texto": "A 'febre' das Tulipas",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Na Holanda do século XVII, as tulipas causaram a chamada 'Tulipomania', onde os bulbos eram negociados por preços astronômicos. Elas simbolizam o amor perfeito, a prosperidade e a beleza.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cores e Mensagens",
+        "paragrafos": [
+          {
+            "texto": "A linguagem das cores",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "• <b>Vermelha:</b> Amor verdadeiro e incondicional.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Amarela:</b> Alegria e luz do sol.",
+            "classe": "paragrafo-conteudo"
+          },
+          {
+            "texto": "• <b>Roxa:</b> Nobreza e realeza.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "❄️ Mantenha-as frescas",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Tulipas gostam de frio! Para mantê-las frescas em vaso, troque a água gelada diariamente e evite colocá-las próximas a fontes de calor. Em vasos, precisam de solo bem drenado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "lirios",
+    "titulo": "LÍRIOS",
+    "subtitulo": "Lírios: elegância e pureza para momentos de reflexão e celebração.",
+    "imagemPrincipal": "./src/flores/Tipos/arranjos/lirios/arranjo_lirios_plantado_vaso_aquario_vidro_220.webp",
+    "resumo": "Os lírios são reverenciados por sua forma majestosa e perfume inebriante. Associados à pureza, renovação e honra, são flores ideais para presentes formais e para decorar ambientes com requinte.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado",
+        "paragrafos": [
+          {
+            "texto": "O símbolo da realeza",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Na Antiguidade, os lírios estavam ligados à realeza e à divindade. O Lírio Branco simboliza a pureza e a inocência, enquanto o Lírio Amarelo expressa amizade e alegria.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Variedades",
+        "paragrafos": [
+          {
+            "texto": "Lírios para todos os gostos",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Os lírios asiáticos são vibrantes e sem perfume, enquanto os lírios orientais são maiores e mais perfumados. Ambos são excelentes para arranjos florais.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "💧 Cuidados essenciais",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Lírios em vasos precisam de bastante luz indireta e rega regular. Ao cortar as flores, remova as anteras (o pólen alaranjado), pois podem manchar e reduzir a longevidade da flor.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "camelias",
+    "titulo": "CAMÉLIAS",
+    "subtitulo": "Camélias: símbolo da longevidade e da admiração eterna.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "Oriunda da Ásia, a Camélia é uma flor de beleza clássica e pétalas perfeitas. Ela simboliza a longevidade, a admiração e a perfeição, sendo muito apreciada em jardins e buquês.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado",
+        "paragrafos": [
+          {
+            "texto": "Beleza e Resiliência",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Camélia é frequentemente associada à resiliência e à vida longa, pois suas flores persistem mesmo durante o inverno. A Camélia Vermelha é um símbolo de paixão não dita.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Solo e Sombra",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Camélia prefere solo ácido e bem drenado. Elas se desenvolvem melhor em locais com sombra parcial, protegidas do sol forte da tarde.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "💦 Poda e Umidade",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Mantenha o solo consistentemente úmido, mas evite o encharcamento. A poda deve ser feita após a floração para manter a forma e estimular o crescimento.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "crisantemos",
+    "titulo": "CRISÂNTEMOS",
+    "subtitulo": "Crisântemos: a flor de ouro que simboliza a vida e a alegria.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "Chamada de 'Flor de Ouro' no Japão, o crisântemo é um símbolo de longevidade, felicidade e boa sorte. É uma flor resistente, com uma variedade incrível de cores e formatos, perfeita para arranjos duradouros.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Simbologia",
+        "paragrafos": [
+          {
+            "texto": "A 'Flor de Ouro' oriental",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "No Japão, o crisântemo é a flor oficial do Imperador e simboliza a perfeição e a imortalidade. No Brasil e em outros países, é frequentemente associado ao Dia de Finados, mas seu significado original é de vida e alegria.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Variedades",
+        "paragrafos": [
+          {
+            "texto": "Diversidade de cores",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Existem crisântemos em quase todas as cores, exceto azul. Os tipos incluem o Pompon (pequenas e redondas) e o Spider (pétalas finas e alongadas).",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "🌞 Sol e Água",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Crisântemos em vaso precisam de luz solar direta ou muita luz indireta. Mantenha o solo úmido e remova as flores secas para estimular novas floradas.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "jasmim",
+    "titulo": "JASMIM",
+    "subtitulo": "Jasmim: o aroma da pureza e da sensualidade.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "O Jasmim é uma das flores mais perfumadas do mundo, famosa por seu aroma doce e intenso. É um símbolo de pureza, amor e sensualidade, muito usado em chás, perfumes e cerimônias.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Aroma e Significado",
+        "paragrafos": [
+          {
+            "texto": "O perfume noturno",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Muitas espécies de Jasmim liberam seu perfume mais forte durante a noite. Na Ásia, ele simboliza o amor, a beleza e a espiritualidade.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Trepar e Florescer",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "O Jasmim é geralmente uma planta trepadeira ou arbustiva. Precisa de bastante sol e um suporte para se desenvolver, além de solo fértil.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "✂️ Poda para Florir",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A poda é essencial para o Jasmim. Poda-se após a floração para remover ramos secos e estimular novos brotos. Rega deve ser moderada, evitando o encharcamento.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "begonias",
+    "titulo": "BEGÔNIAS",
+    "subtitulo": "Begônias: a flor da inocência, lealdade e delicadeza.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "Com suas folhas vistosas e flores em cachos delicados, a Begônia é ideal para ambientes internos. Ela simboliza a inocência, a lealdade e a beleza sutil.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado",
+        "paragrafos": [
+          {
+            "texto": "Inocência e Gratidão",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Begônia é a flor da gratidão. É um presente perfeito para agradecer um gesto gentil ou para decorar a casa com um toque de beleza inocente.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Ambientes Internos",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "As Begônias gostam de muita luz indireta, mas não de sol direto. São muito sensíveis ao frio e devem ser mantidas dentro de casa ou em varandas protegidas.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "💧 Rega e Drenagem",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Regue quando o topo do solo estiver seco, mas cuidado para não molhar as folhas, o que pode causar fungos. Use vasos com excelente drenagem.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "copo-de-leite",
+    "titulo": "COPO-DE-LEITE",
+    "subtitulo": "Copo-de-Leite: a elegância que traduz paz e pureza.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "Com sua forma escultural e cor branca imaculada, o Copo-de-Leite é uma das flores mais elegantes. Simboliza a pureza, a paz e a sofisticação, sendo muito popular em casamentos e arranjos minimalistas.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado",
+        "paragrafos": [
+          {
+            "texto": "A flor da pureza",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "O Copo-de-Leite é frequentemente associado à pureza e à inocência. Em algumas culturas, a flor também simboliza a boa sorte e a prosperidade.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Características",
+        "paragrafos": [
+          {
+            "texto": "Escultura Natural",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "O que parece ser a pétala é, na verdade, uma bráctea (folha modificada) chamada espata, que envolve a inflorescência (espádice). A planta ama ambientes úmidos.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "💧 Muita Água e Meia-Sombra",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "O Copo-de-Leite gosta de muita água e solo sempre úmido. Prefere meia-sombra ou luz solar suave da manhã.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "violetas",
+    "titulo": "VIOLETAS",
+    "subtitulo": "Violetas: o charme discreto que representa a lealdade e a modéstia.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "As violetas são um clássico do cultivo em casa. Elas simbolizam a modéstia, a lealdade e o afeto. Com seu tamanho compacto e cores vibrantes, são perfeitas para dar vida a qualquer canto.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado",
+        "paragrafos": [
+          {
+            "texto": "O Charme da Modéstia",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Violeta representa a lealdade duradoura e a modéstia, pois suas flores tendem a ficar escondidas entre as folhas. É um presente clássico e atencioso.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Luz e Calor",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Violetas precisam de luz, mas não de sol direto, que pode queimar suas folhas. São sensíveis ao frio e gostam de temperaturas estáveis.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "💧 Rega pelo Pratinho",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A melhor forma de regar é colocando água no pratinho por 15 minutos, deixando a planta absorver a umidade por baixo. Nunca molhe as folhas para evitar manchas e fungos.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "azaleias",
+    "titulo": "AZALEIAS",
+    "subtitulo": "Azaleias: o espetáculo da natureza que simboliza o amor à primeira vista.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "Com suas flores abundantes e coloridas, a Azaleia é a estrela da primavera. Simboliza o amor à primeira vista, a felicidade e a elegância. É uma planta que transforma qualquer jardim ou vaso em um espetáculo de cor.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado",
+        "paragrafos": [
+          {
+            "texto": "O Amor à Primeira Vista",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A explosão de flores da Azaleia a tornou símbolo do amor à primeira vista. É também usada para expressar gratidão e alegria.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Ambientes Ácidos",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Azaleia adora solo ácido. Elas florescem melhor em meia-sombra, especialmente protegidas do sol forte da tarde.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "💧 Rega e Poda",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A rega deve ser constante, mantendo o solo úmido, mas nunca encharcado. A poda deve ser feita logo após a floração para garantir um crescimento denso e saudável.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "gardenias",
+    "titulo": "GARDÊNIAS",
+    "subtitulo": "Gardênias: a elegância clássica e o perfume marcante da pureza.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "As Gardênias são conhecidas por suas flores brancas perfeitas e seu perfume intenso e inconfundível. Elas simbolizam a pureza, o amor secreto e a alegria.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Aroma e Significado",
+        "paragrafos": [
+          {
+            "texto": "A Fragrância da Pureza",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "O perfume da Gardênia é um clássico. A flor simboliza a pureza e o amor secreto. É uma flor tradicional em casamentos.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Jardim e Vaso",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Gardênia prefere solo ácido e muita luz indireta. É uma planta que se adapta bem tanto a vasos quanto a jardins.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "💦 Umidade e Sol",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Mantenha a umidade alta, especialmente nos dias quentes. A rega deve ser equilibrada, evitando que o solo fique seco ou encharcado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "dalias",
+    "titulo": "DÁLIAS",
+    "subtitulo": "Dálias: a flor que celebra a união e a gratidão.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "As Dálias são famosas pela complexidade e variedade de suas formas. Simbolizam a elegância, a dignidade, o compromisso e a união duradoura. São flores espetaculares para arranjos grandiosos.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado",
+        "paragrafos": [
+          {
+            "texto": "Símbolo de União",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Dália simboliza o compromisso e o laço duradouro, sendo popular em celebrações de aniversário de casamento.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Variedades",
+        "paragrafos": [
+          {
+            "texto": "Formas e Cores",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Existem Dálias em quase todos os formatos e cores, como as 'Pompons', 'Cactus' e 'Anemone'.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "🌞 Sol Pleno",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Dálias precisam de sol pleno para florescerem. O solo deve ser rico em matéria orgânica e bem drenado. A rega é essencial durante os períodos de crescimento.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "amarilis",
+    "titulo": "AMARYLLIS",
+    "subtitulo": "Amaryllis: a flor que exalta o orgulho e a beleza radiante.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "Com suas hastes altas e flores grandes em formato de trombeta, a Amaryllis é uma flor que exala confiança. Ela simboliza o orgulho, a beleza radiante e o esforço recompensado.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado",
+        "paragrafos": [
+          {
+            "texto": "Orgulho e Determinação",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Na mitologia grega, a Amaryllis está ligada à determinação e ao esforço. É a flor ideal para celebrar conquistas pessoais e profissionais.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Cultivo de Bulbos",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Amaryllis é cultivada a partir de um bulbo. Ela requer muita luz indireta e um período de dormência (secura) após a floração para estimular o próximo ciclo.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "💧 Rega Controlada",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Regue com moderação. O bulbo da Amaryllis é sensível ao excesso de água, que pode causar apodrecimento. Use um vaso bem drenado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "anturios",
+    "titulo": "ANTÚRIOS",
+    "subtitulo": "Antúrios: a flor da hospitalidade e do exotismo elegante.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "Famosos por suas flores em formato de coração e sua durabilidade, os Antúrios simbolizam a hospitalidade, a prosperidade e a beleza exótica. São ideais para decorar ambientes internos com um toque tropical e moderno.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Simbologia",
+        "paragrafos": [
+          {
+            "texto": "O Coração Hospitaleiro",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "O formato de coração das brácteas (a parte colorida) fez do Antúrio um símbolo de hospitalidade e de bons augúrios.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Características",
+        "paragrafos": [
+          {
+            "texto": "Flores Duradouras",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "O Antúrio é muito valorizado pela longevidade de suas 'flores'. Prefere ambientes úmidos e quentes.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "💦 Calor e Umidade",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Mantenha a planta em local quente e com alta umidade. A rega deve ser moderada, esperando o solo secar levemente entre uma rega e outra.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "petunias",
+    "titulo": "PETÚNIAS",
+    "subtitulo": "Petúnias: a flor que expressa a paixão intensa e o desejo.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "Com suas flores em formato de trombeta e cores que variam do branco ao roxo intenso, as Petúnias são um convite visual. Elas simbolizam a paixão, o desejo e a entrega.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Significado",
+        "paragrafos": [
+          {
+            "texto": "A Linguagem do Desejo",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Na linguagem das flores, a Petúnia é frequentemente associada à expressão de sentimentos intensos e à paixão não escondida.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Jardim e Canteiros",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "As Petúnias são excelentes para canteiros, vasos suspensos e bordas de jardim. Elas precisam de bastante sol para florescerem em abundância.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "💧 Rega e Poda",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Regue regularmente, mantendo o solo úmido. A poda das flores murchas é essencial para estimular novas floradas e prolongar o ciclo de vida da planta.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "lavandas",
+    "titulo": "LAVANDAS",
+    "subtitulo": "Lavandas: o aroma calmante que simboliza a pureza e a paz.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "A Lavanda é mais do que uma flor; é um símbolo de tranquilidade, pureza e cura. Seu aroma inconfundível é famoso por suas propriedades relaxantes e purificadoras.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Aroma e Significado",
+        "paragrafos": [
+          {
+            "texto": "O Perfume da Calma",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda tem sido usada por séculos para purificação e aromaterapia. Ela simboliza a calma, a devoção e a felicidade.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Sol e Drenagem",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda precisa de muito sol e solo extremamente bem drenado. Ela odeia solo encharcado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "✂️ Poda e Colheita",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Pode a planta levemente após a floração. A colheita deve ser feita quando as flores começarem a abrir para preservar o máximo do aroma.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "bromelia",
+    "titulo": "BROMÉLIA",
+    "subtitulo": "Lavandas: o aroma calmante que simboliza a pureza e a paz.",
+    "imagemPrincipal": "./src/buques/20.jpg",
+    "resumo": "A Lavanda é mais do que uma flor; é um símbolo de tranquilidade, pureza e cura. Seu aroma inconfundível é famoso por suas propriedades relaxantes e purificadoras.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Aroma e Significado",
+        "paragrafos": [
+          {
+            "texto": "O Perfume da Calma",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda tem sido usada por séculos para purificação e aromaterapia. Ela simboliza a calma, a devoção e a felicidade.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Sol e Drenagem",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda precisa de muito sol e solo extremamente bem drenado. Ela odeia solo encharcado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "✂️ Poda e Colheita",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Pode a planta levemente após a floração. A colheita deve ser feita quando as flores começarem a abrir para preservar o máximo do aroma.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "calanchoê",
+    "titulo": "CALANCHOÊ",
+    "subtitulo": "Lavandas: o aroma calmante que simboliza a pureza e a paz.",
+    "imagemPrincipal": "./src/flores/Especies/Calanchoe/03.webp",
+    "resumo": "A Lavanda é mais do que uma flor; é um símbolo de tranquilidade, pureza e cura. Seu aroma inconfundível é famoso por suas propriedades relaxantes e purificadoras.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Aroma e Significado",
+        "paragrafos": [
+          {
+            "texto": "O Perfume da Calma",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda tem sido usada por séculos para purificação e aromaterapia. Ela simboliza a calma, a devoção e a felicidade.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Sol e Drenagem",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda precisa de muito sol e solo extremamente bem drenado. Ela odeia solo encharcado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "✂️ Poda e Colheita",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Pode a planta levemente após a floração. A colheita deve ser feita quando as flores começarem a abrir para preservar o máximo do aroma.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "flor de noiva",
+    "titulo": "Flor de Noiva",
+    "subtitulo": "Lavandas: o aroma calmante que simboliza a pureza e a paz.",
+    "imagemPrincipal": "./src/flores/Especies/flor-de-noiva/01.webp",
+    "resumo": "A Lavanda é mais do que uma flor; é um símbolo de tranquilidade, pureza e cura. Seu aroma inconfundível é famoso por suas propriedades relaxantes e purificadoras.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Aroma e Significado",
+        "paragrafos": [
+          {
+            "texto": "O Perfume da Calma",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda tem sido usada por séculos para purificação e aromaterapia. Ela simboliza a calma, a devoção e a felicidade.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Sol e Drenagem",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda precisa de muito sol e solo extremamente bem drenado. Ela odeia solo encharcado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "✂️ Poda e Colheita",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Pode a planta levemente após a floração. A colheita deve ser feita quando as flores começarem a abrir para preservar o máximo do aroma.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "astromelias",
+    "titulo": "Astromélias",
+    "subtitulo": "Lavandas: o aroma calmante que simboliza a pureza e a paz.",
+    "imagemPrincipal": "./src/flores/Tipos/arranjos/astromelias/arranjo_astromelia_12_rosas_vaso_aquario_vidro_430.webp",
+    "resumo": "A Lavanda é mais do que uma flor; é um símbolo de tranquilidade, pureza e cura. Seu aroma inconfundível é famoso por suas propriedades relaxantes e purificadoras.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Aroma e Significado",
+        "paragrafos": [
+          {
+            "texto": "O Perfume da Calma",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda tem sido usada por séculos para purificação e aromaterapia. Ela simboliza a calma, a devoção e a felicidade.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Sol e Drenagem",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda precisa de muito sol e solo extremamente bem drenado. Ela odeia solo encharcado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "✂️ Poda e Colheita",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Pode a planta levemente após a floração. A colheita deve ser feita quando as flores começarem a abrir para preservar o máximo do aroma.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "gerberas",
+    "titulo": "GERBERAS",
+    "subtitulo": "Lavandas: o aroma calmante que simboliza a pureza e a paz.",
+    "imagemPrincipal": "./src/flores/Tipos/arranjos/gerberas/arranjo_10_gerberas_10_rosas_vaso_aquario_vidro_460.webp",
+    "resumo": "A Lavanda é mais do que uma flor; é um símbolo de tranquilidade, pureza e cura. Seu aroma inconfundível é famoso por suas propriedades relaxantes e purificadoras.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Aroma e Significado",
+        "paragrafos": [
+          {
+            "texto": "O Perfume da Calma",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda tem sido usada por séculos para purificação e aromaterapia. Ela simboliza a calma, a devoção e a felicidade.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Sol e Drenagem",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda precisa de muito sol e solo extremamente bem drenado. Ela odeia solo encharcado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "✂️ Poda e Colheita",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Pode a planta levemente após a floração. A colheita deve ser feita quando as flores começarem a abrir para preservar o máximo do aroma.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "lisiantos",
+    "titulo": "LISIANTOS",
+    "subtitulo": "Lavandas: o aroma calmante que simboliza a pureza e a paz.",
+    "imagemPrincipal": "./src/flores/Tipos/arranjos/lisiantos/arranjo_lisiantos_vaso-cilindro_380.webp",
+    "resumo": "A Lavanda é mais do que uma flor; é um símbolo de tranquilidade, pureza e cura. Seu aroma inconfundível é famoso por suas propriedades relaxantes e purificadoras.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Aroma e Significado",
+        "paragrafos": [
+          {
+            "texto": "O Perfume da Calma",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda tem sido usada por séculos para purificação e aromaterapia. Ela simboliza a calma, a devoção e a felicidade.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Sol e Drenagem",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda precisa de muito sol e solo extremamente bem drenado. Ela odeia solo encharcado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "✂️ Poda e Colheita",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Pode a planta levemente após a floração. A colheita deve ser feita quando as flores começarem a abrir para preservar o máximo do aroma.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "tipo": "angelicas",
+    "titulo": "ANGÉLICAS",
+    "subtitulo": "Lavandas: o aroma calmante que simboliza a pureza e a paz.",
+    "imagemPrincipal": "./src/flores/Tipos/arranjos/lisiantos/arranjo_lisiantos_vaso-cilindro_380.webp",
+    "resumo": "A Lavanda é mais do que uma flor; é um símbolo de tranquilidade, pureza e cura. Seu aroma inconfundível é famoso por suas propriedades relaxantes e purificadoras.",
+    "conteudoDetalhado": [
+      {
+        "tituloSecao": "Aroma e Significado",
+        "paragrafos": [
+          {
+            "texto": "O Perfume da Calma",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda tem sido usada por séculos para purificação e aromaterapia. Ela simboliza a calma, a devoção e a felicidade.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cultivo",
+        "paragrafos": [
+          {
+            "texto": "Sol e Drenagem",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "A Lavanda precisa de muito sol e solo extremamente bem drenado. Ela odeia solo encharcado.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      },
+      {
+        "tituloSecao": "Cuidados",
+        "paragrafos": [
+          {
+            "texto": "✂️ Poda e Colheita",
+            "classe": "subtitulo-secao"
+          },
+          {
+            "texto": "Pode a planta levemente após a floração. A colheita deve ser feita quando as flores começarem a abrir para preservar o máximo do aroma.",
+            "classe": "paragrafo-conteudo"
+          }
+        ]
+      }
+    ]
+  }
+]

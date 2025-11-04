@@ -1,0 +1,36 @@
+@import url(./base.css);
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap");
+
+.inicio_buque {
+  width: auto;
+  height: auto;
+
+  text-align: center;
+  justify-content: center;
+
+  padding-top: 4rem;
+  color: var(--fonte-escrita);
+}
+
+.inicio_buque h1 {
+  font-family: var(--fonte-escrita);
+  font-weight: bold;
+  font-size: 64px;
+  color: var(--roxo-fonte);
+}
+
+.inicio_buque img {
+  width: 157px;
+  margin-top: -1.75rem;
+  margin-left: 109px;
+
+  margin-bottom: 2rem;
+}
+
+.produto-descricao {
+  margin-bottom: 1rem;
+}

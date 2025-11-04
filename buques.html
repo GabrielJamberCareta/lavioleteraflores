@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="./assets/css/base.css">
+     <link rel="stylesheet" href="./assets/css/buques.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Buquês</title>
+</head>
+<body>
+
+    <header> 
+  <div class="navbar">
+      <button class="hamburger-menu" aria-label="Abrir Menu" id="hamburger-btn">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+    </div>
+    <nav class="mobile-dropdown-menu" id="mobile-menu-dropdown">
+    <ul>
+        <li><a href="./index.html">Início</a></li>
+        <li><a href="./plano-de-assinatura.html">Planos de Assinatura</a></li>
+        <li><a href="./promocoes.html">Promoções</a></li>
+        <li><a class="selecionado" href="./buques.html">Buquês</a></li>
+        <li><a href="./tipos-de-flores.html">Tipos de Flores</a></li>
+    </ul>
+</nav>
+    <div class="logo">
+        <img src="./src/Logo.jpg" alt="Logo da Floricultura" class="logo-img" /> 
+    </div>
+
+    <ul class="menus">
+        <li><a href="./index.html">Início</a></li>
+        <li><a href="./plano-de-assinatura.html">Planos de Assinatura</a></li>
+        <li><a href="./promocoes.html">Promoções</a></li>
+        <li><a class="selecionado" href="./buques.html">Buquês</a></li>
+        <li><a href="./tipos-de-flores.html">Tipos de Flores</a></li>
+    </ul>
+</header>
+
+
+<div class="inicio_buque">
+  <h1>Buquês</h1>
+  <img src="./src/baixo_titulo_branco.png" alt="">
+</div>    
+
+<div class="bg-roxo margin-1">
+<div class="texto_assinatura">
+  <p>Imagine a alegria de receber um arranjo exclusivo de flores toda semana… ou viver em um ambiente que nunca perde o encanto de estar sempre florido!”</p>
+  <p>Foi pensando em você que a <b>La Violetera</b> criou o serviço de assinatura de flores: toda semana, um arranjo novo e cheio de encanto!</p>
+  <p>Você só decide o destino e a <b>La Violetera</b> faz o resto: flores frescas, selecionadas com cuidado e uma curadoria especial para criar arranjos sofisticados e únicos.</p>
+
+  <div class="filtros">
+    <label for="ordenar">Ordenar por:</label><br>
+    
+    <div class="custom-select-wrapper" id="ordenar-custom">
+        <div class="select-selected">Mais vendidos</div>
+        
+        <div class="select-items select-hide">
+            <div data-value="vendidosDesc">Mais vendidos</div>
+            <div data-value="vendidosAsc">Menos vendidos</div>
+            <div data-value="precoDesc">Maior preço</div>
+            <div data-value="precoAsc">Menor preço</div>
+        </div>
+    </div>
+</div>
+</div>
+
+<div class="transicao_5 margin-1 -margin-top ">  <img src="./src/Transicao8.png" alt=""></div>
+<div id="lista-produtos"></div>
+
+<div class="transicao_5 margin-1">  <img src="./src/transicao2.png" alt=""></div>
+<footer>
+  <section>
+    <div class="inicio_rodape"><img class="logo_rodape" src="./src/Logo_branca_sem fundo.png" alt="">
+  <p>Há mais de 30 primaveras cultivamos não apenas flores, mas também experiência, cuidado e dedicação. Na Floricultura La Violetera, evoluímos a cada estação para encantar você com momentos ainda mais especiais.</p>
+  </div>
+    <div class="itens_rodape"><img src="./src/icones/localizacao.png" alt="Localização">
+    <p>Praça Gióia Júnior, 1 - Chácara Itaim, São Paulo - SP, 04533-120</p>
+  </div>
+  <!-- Numero -->
+  <div class="itens_rodape"><img src="./src/icones/telefone.png" alt="Telefone">
+    <p>(11) 3078-1976</p>
+  </div>
+  <!-- Celular -->
+  <div class="itens_rodape"><img src="./src/icones/whatsapp.png" alt="whatsapp">
+    <p>(11) 94679-7536</p>
+  </div>
+  <!-- Instagram -->
+  <div class="itens_rodape"><img src="./src/icones/instagram.png" alt="Instagram">
+    <p>lavioleterafloress</p>
+  </div>
+
+  <hr class="linha_separacao"></hr>
+    
+  <!-- Horário -->
+  <div class="itens_rodape"><img src="./src/icones/relogio.png" alt="Relógio">
+    <p><b>Horário de Atendimento</b></p>
+  </div>
+  <div>
+    <p class="texto_rodape_pequeno">Seg a Sex das 7h30 às 22h00</p>
+  <p class="texto_rodape_pequeno">Sab das 8h00 às 21h00</p>
+  <p class="texto_rodape_pequeno">Dom das 8h00 às 18h30</p></div>
+  <hr class="linha_separacao"></hr>
+  <!-- Mais sobre nossas políticas -->
+  <div class="itens_rodape">
+    <p><b>Mais sobre nossas políticas</b></p>
+  </div>
+  <div> <p class="texto_rodape_pequeno">Política de Privacidade</p>
+  <p class="texto_rodape_pequeno">Política de Reembolso</p></div>
+  </section>
+  <iframe id="iframe_maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7104.791965776968!2d-46.687020745658!3d-23.586785647764785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce57c30a802c99%3A0x1337918224657c37!2sL%C3%A1%20Violetera%20Flores!5e0!3m2!1spt-BR!2sbr!4v1759527237625!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  
+</footer>
+<div id="final_rodape"><p>Copyright © 2025 La Violetera Flores | Criado por <a target="_blank" href="https://hubgh.com.br/">GHub - Soluções em Tecnologia</a></p></div>
+
+<script>
+    // A chave do filtro. DEVE corresponder a um valor no seu campo 'categoria' do JSON.
+    const categoriaPagina = "buquê"; 
+    const exibirDescricao = false; 
+    // URL UNIFICADA para a página de detalhes que você adaptou na resposta anterior
+    const urlDetalhe = "detalhe-produto.html?id="; 
+</script>
+
+<script src="./assets/JS/index.js"></script>
+<script src="./assets/JS/produtos-lista.js"></script>
+
+</body>
+</html>

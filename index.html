@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/css/index.css" />
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Inicio</title>
+  </head>
+  <body>
+    <header> 
+  <div class="navbar">
+      <button class="hamburger-menu" aria-label="Abrir Menu" id="hamburger-btn">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+    </div>
+    <nav class="mobile-dropdown-menu" id="mobile-menu-dropdown">
+    <ul>
+        <li><a class="selecionado" href="./index.html">Início</a></li>
+        <li><a href="./plano-de-assinatura.html">Planos de Assinatura</a></li>
+        <li><a href="./promocoes.html">Promoções</a></li>
+        <li><a href="./buques.html">Buquês</a></li>
+        <li><a href="./tipos-de-flores.html">Tipos de Flores</a></li>
+    </ul>
+</nav>
+    <div class="logo">
+        <img src="./src/Logo.jpg" alt="Logo da Floricultura" class="logo-img" /> 
+    </div>
+
+    <ul class="menus">
+        <li><a class="selecionado" href="./index.html">Início</a></li>
+        <li><a href="./plano-de-assinatura.html">Planos de Assinatura</a></li>
+        <li><a href="./promocoes.html">Promoções</a></li>
+        <li><a href="./buques.html">Buquês</a></li>
+        <li><a href="./tipos-de-flores.html">Tipos de Flores</a></li>
+    </ul>
+</header>
+    <!-- Carrossel Inicio -->
+    <section class="carrossel">
+      
+      <div class="carousel">
+        <!-- Slides -->
+        <div class="slide active">
+          <img src="./src/img_carrossel01.webp" alt="Plano de Assinatura" />
+          <div class="caption">
+            <h2>Plano de Assinatura</h2>
+            <p>Conheça nossos planos</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="./src/img_carrossel02.webp" alt="Flores Especiais" />
+          <div class="caption">
+            <h2>Flores Especiais</h2>
+            <p>Encante quem você ama</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="./src/img_carrossel03.webp" alt="Buquês Exclusivos" />
+          <div class="caption">
+            <h2>Promoções Exclusivos</h2>
+            <p>Preços menores</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="./src/img_carrossel04.webp" alt="Buquês Exclusivos" />
+          <div class="caption">
+            <h2>Buquês</h2>
+            <p>Momentos únicos com flores</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="./src/img_carrossel05.webp" alt="Buquês Exclusivos" />
+          <div class="caption">
+            <h2>Buquês de Rosas</h2>
+            <p>Momentos únicos com rosas</p>
+          </div>
+
+        <!-- Botões de navegação -->
+        <button class="prev">&#10094;</button>
+        <button class="next">&#10095;</button>
+
+        <!-- Indicadores -->
+        <div class="indicators"></div>
+      </div>
+    </section>
+
+    <!-- Os mais vendidos -->
+    <section class="mais-vendidos">
+      <div class="mais-vendidos-div">
+       <a href="./mais-vendidos.html"><h2>OS MAIS VENDIDOS</h2></a>
+
+        <!-- Conteudo Carrossel Mais Vendidos -->
+
+         <div class="carousel-container">
+        <div class="carousel-track" id="mais-vendidos-track">
+            </div>
+
+        <div class="carousel-nav" id="mais-vendidos-nav">
+            </div>
+    </div>
+
+</section>
+
+<div class="transicao_5"><img src="./src/transicao1.png" alt="" /></div>
+
+    <!-- Sobre Nós -->
+    <section class="sobre_nos">
+      <div class="sobre_nos_titulo">
+        <img src="./src/passaro.png" alt="">
+        <div class="sobre_nos_fonte">
+          <h3 class="fonte-principal">A La Violetera é referência em flores, trabalhando com essência e alma</h3>
+        </div>
+        <!-- espaçamento -->
+        <div></div>
+      </div>
+
+      <div class="sobre_nos_info">
+ <div class="sobre_nos_info-txt">
+ <h3 class="fonte-secundaria">
+                <span class="counter-prefix">+</span> 
+                <span class="counter" data-target="30">0</span>
+            </h3>
+ <p class="fonte-secundaria-p">Primaveras florindo com vocês</p>
+ </div>
+ <div class="sobre_nos_info-txt">
+ <h3 class="fonte-secundaria">
+                <span class="counter-prefix">+</span> 
+                <span class="counter" data-target="12">0</span> 
+                <span class="counter-suffix">K</span>
+            </h3>
+ <p class="fonte-secundaria-p">Serviços no último ano</p>
+ </div>
+ <div class="sobre_nos_info-txt">
+ <h3 class="fonte-secundaria">
+                <span class="counter" data-target="100">0</span>
+                <span class="counter-suffix">%</span>
+            </h3>
+ <p class="fonte-secundaria-p">Satisfação de nossos clientes</p>
+ </div>
+ </div>
+    </section>
+  <div class="transicao_5"><img src="./src/transicao2.png" alt="" /></div>
+
+    <!-- Nossos Buquês -->
+    <section class="mais-vendidos buques-destaque">
+      <div class="mais-vendidos-div buques-destaque-div">
+       <a href="./buques.html"><h2>NOSSOS BUQUÊS</h2></a>
+
+        <!-- Conteudo Carrossel Mais Vendidos -->
+
+         <div class="carousel-container" id="buques-carousel-container">
+        <div class="carousel-track" id="buques-track">
+            </div>
+
+        <div class="carousel-nav" id="buques-nav">
+            </div>
+    </div>
+</section>
+
+<section class="tipos_de_flores custom-carousel">
+    <div class="tipos_de_flores-titulo">
+        <h2>Tipos de Flores</h2>
+        <img src="./src/baixo_titulo_branco.png" alt="">
+    </div>
+    
+    <div class="custom-carousel-track" id="tipos-flores-track">
+        </div>
+    
+    <div class="carousel-nav" id="tipos-flores-nav">
+        </div>
+</section>
+<div class="transicao_5 transicao1"><img src="./src/transicao3.png" alt="" /></div>
+
+<!-- Sobre nós 02 -->
+<section class="sobre_nos-02">
+  
+  <div class="sobre_nos-02_info">
+    <img src="./src/Logo.jpg" alt="">
+    <p>Na Floricultura <b>La Violetera</b>, acreditamos que cada flor carrega um gesto especial. Estamos aqui para tornar seus presentes ainda mais significativos, com delicadeza no atendimento e a melhor qualidade em cada detalhe. Receber sua preferência é um presente para nós, e somos imensamente gratos por poder fazer parte dos seus momentos</p>
+    <a href="./sobre-nos.html">SAIBA MAIS</a>
+  </div>
+  <div class="fundo-galho01"><img src="./src/fundo_galho.png" alt=""></div>
+</section>
+
+<!-- Nossos Cliente -->
+ <section class="clientes-carousel">
+  <h2 class="clientes-titulo">Nossos Clientes</h2>
+  <div class="clientes-track">
+    <div class="cliente-logo"><img src="./src/arezzo-logo1.png" alt="Arezzo"></div>
+    <div class="cliente-logo"><img src="./src/Logo_Gradiente.png" alt="Gradiente"></div>
+    <div class="cliente-logo"><img src="./src/Logo_GHUB.png" alt="GH Hub"></div>
+  </div>
+</section>
+
+<div class="transicao_5 margin-1">  <img src="./src/transicao4.png" alt=""></div>
+
+<footer>
+
+  <section>
+    <div class="inicio_rodape"><img class="logo_rodape" src="./src/Logo_branca_sem fundo.png" alt="">
+  <p>Há mais de 30 primaveras cultivamos não apenas flores, mas também experiência, cuidado e dedicação. Na Floricultura La Violetera, evoluímos a cada estação para encantar você com momentos ainda mais especiais.</p>
+  </div>
+    <div class="itens_rodape"><img src="./src/icones/localizacao.png" alt="Localização">
+    <p>Praça Gióia Júnior, 1 - Chácara Itaim, São Paulo - SP, 04533-120</p>
+  </div>
+  <!-- Numero -->
+  <div class="itens_rodape"><img src="./src/icones/telefone.png" alt="Telefone">
+    <p>(11) 3078-1976</p>
+  </div>
+  <!-- Celular -->
+  <div class="itens_rodape"><img src="./src/icones/whatsapp.png" alt="whatsapp">
+    <p>(11) 94679-7536</p>
+  </div>
+  <!-- Instagram -->
+  <div class="itens_rodape"><img src="./src/icones/instagram.png" alt="Instagram">
+    <p>lavioleterafloress</p>
+  </div>
+
+  <hr class="linha_separacao"></hr>
+    
+  <!-- Horário -->
+  <div class="itens_rodape"><img src="./src/icones/relogio.png" alt="Relógio">
+    <p><b>Horário de Atendimento</b></p>
+  </div>
+  <div>
+    <p class="texto_rodape_pequeno">Seg a Sex das 7h30 às 22h00</p>
+  <p class="texto_rodape_pequeno">Sab das 8h00 às 21h00</p>
+  <p class="texto_rodape_pequeno">Dom das 8h00 às 18h30</p></div>
+  <hr class="linha_separacao"></hr>
+  <!-- Mais sobre nossas políticas -->
+  <div class="itens_rodape">
+    <p><b>Mais sobre nossas políticas</b></p>
+  </div>
+  <div> <p class="texto_rodape_pequeno">Política de Privacidade</p>
+  <p class="texto_rodape_pequeno">Política de Reembolso</p></div>
+  </section>
+  <iframe id="iframe_maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7104.791965776968!2d-46.687020745658!3d-23.586785647764785!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce57c30a802c99%3A0x1337918224657c37!2sL%C3%A1%20Violetera%20Flores!5e0!3m2!1spt-BR!2sbr!4v1759527237625!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  
+</footer>
+<div id="final_rodape"><p>Copyright © 2025 La Violetera Flores | Criado por <a target="_blank" href="https://hubgh.com.br/">GHub - Soluções em Tecnologia</a></p></div>
+
+    <script src="./assets/JS/index.js"></script>
+    <script src="./assets/JS/tipos-flores-carousel.js"></script>
+    <script src="./assets/JS/mais-vendidos-carrousel.js"></script>
+    <script src="./assets/JS/buques-carousel.js"></script>
+    <script src="./assets/JS/counter.js"></script>
+  </body>
+</html>

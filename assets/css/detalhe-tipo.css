@@ -1,0 +1,75 @@
+@import url(./base.css);
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap");
+
+.resumo-tipo {
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+/* Container do menu de abas */
+.abas-menu-container {
+  display: flex; /* Para alinhar as abas lado a lado */
+  gap: 10px;
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+/* Estilo da aba (o "botão" de texto) */
+.aba-menu {
+  text-decoration: none;
+  padding-bottom: 10px;
+  font-weight: 500;
+  font-size: 19px;
+  cursor: pointer;
+  transition: color 0.3s;
+  color: var(--roxo-fonte);
+  font-family: "Newsreader";
+  text-align: center;
+}
+
+/* Estilo da aba ativa (com sublinhado) */
+.aba-menu.aba-ativa {
+  border-bottom: 3px solid var(--roxo-fonte);
+  font-weight: bold;
+}
+
+/* Container do conteúdo detalhado */
+.aba-conteudo {
+  display: none; /* Crucial: Esconde todos os conteúdos por padrão */
+  padding: 20px 0;
+  animation: fadeIn 0.5s;
+}
+
+/* Mostra apenas o conteúdo ativo */
+.aba-conteudo.conteudo-ativo {
+  display: block; /* Crucial: Mostra o conteúdo ativo */
+}
+
+/* Estilo para o subtítulo 'O significado das orquídeas' */
+.subtitulo-secao {
+  color: var(--roxo-fonte);
+  font-weight: 500;
+  font-family: "Roboto Condensed";
+  margin-bottom: 1rem;
+  font-size: 18px;
+}
+
+.paragrafo-conteudo {
+  color: var(--roxo-fonte);
+  font-size: 18px;
+  font-family: "Roboto Condensed";
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

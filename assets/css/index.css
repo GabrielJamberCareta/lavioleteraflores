@@ -1,0 +1,533 @@
+@import url(./base.css);
+@import url("https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* Carrossel Inicio */
+
+.carrossel {
+  margin-bottom: 2rem;
+}
+
+.carousel {
+  position: relative;
+  width: 90%;
+  margin-left: 5%;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.slide {
+  display: none;
+  position: relative;
+}
+
+.slide.active {
+  display: block;
+}
+
+.slide img {
+  width: 100%;
+  display: block;
+}
+
+.caption {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: white;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.caption h2 {
+  font-size: 2rem;
+  font-family: "Georgia", serif;
+}
+
+.caption p {
+  font-size: 1.2rem;
+}
+
+/* Botões de navegação */
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
+
+/* Indicadores */
+.indicators {
+  text-align: center;
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+}
+
+.indicators span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 4px;
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.indicators .active {
+  background: var(--roxo);
+}
+
+/* Mais vendidos */
+
+.mais-vendidos-div {
+  background-image: url("/src/fundo-plantas-2.webp");
+  background-size: cover;
+  height: auto;
+  padding-bottom: 3rem;
+}
+
+.mais-vendidos h2 {
+  font-family: var(--fonte-principal);
+  font-weight: bold;
+  color: var(--roxo-fonte);
+  text-align: center;
+  text-decoration: underline;
+
+  padding-top: 2rem;
+
+  font-size: 30px;
+}
+
+.mais-vendidos img {
+  width: 100%;
+}
+
+/* Carrossel Mais Vendidos */
+
+.carousel-container {
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 450px;
+  overflow: hidden;
+  position: relative;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+  flex-wrap: nowrap;
+
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;
+  gap: 20px;
+  padding-left: calc(50% - (200px / 2));
+  padding-right: 20px;
+  scroll-snap-type: x mandatory;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+  height: 0;
+}
+
+.carousel-track a {
+  scroll-snap-align: center; /* 🛑 NOVO: Faz o elemento parar no centro */
+  flex-shrink: 0;
+}
+
+.card {
+  margin: 0; /* espaço entre cards */
+  height: 310px;
+  width: 225px !important;
+  overflow: hidden;
+  flex-shrink: 0; /* impede encolhimento */
+  margin-bottom: 0 !important;
+
+  color: var(--cinza-fonte);
+  text-align: left;
+  font-family: var(--fonte-principal);
+  display: flex; /* Habilita o Flexbox */
+  flex-direction: column; /* Organiza os itens (imagem, h3, p) verticalmente */
+  align-items: center; /* Centraliza horizontalmente (o eixo transversal) */
+  text-align: center;
+}
+
+.card img {
+  border-radius: 7px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 200px !important;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 2px 0;
+}
+
+.card p {
+  font-size: 16px;
+  margin-bottom: 5px;
+  font-weight: 400;
+}
+
+/* Navegação */
+.carousel-nav {
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin: 0 4px;
+  background: #fff;
+  border-radius: 50%;
+  border: var(--roxo) 1px solid;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.dot.active {
+  background: var(--roxo);
+}
+
+/* Sobre Nós */
+
+.sobre_nos img {
+  margin-top: 2rem;
+  width: 250px;
+}
+
+.sobre_nos_fonte {
+  text-align: center;
+  padding: 0 1rem;
+}
+
+.sobre_nos_info {
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+
+  justify-content: center;
+}
+
+.sobre_nos_info-txt {
+  margin: 1rem;
+  width: 40%;
+  line-height: 1.2;
+}
+
+.sobre_nos_info-txt:first-child {
+  width: 45%;
+  margin-top: 2rem;
+}
+
+.fonte-secundaria {
+  font-size: 40px;
+}
+
+.fonte-secundaria-p {
+  font-size: 20px;
+}
+
+/* Tipos de Flores */
+
+.tipos_de_flores {
+  background-color: var(--roxo-fonte);
+  color: #fff;
+  padding-bottom: 8rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tipos_de_flores-titulo {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.tipos_de_flores-titulo h2 {
+  font-family: var(--fonte-escrita);
+  font-weight: bold;
+  font-size: 54px;
+  margin-bottom: -1rem;
+}
+
+.tipos_de_flores-titulo img {
+  /* width: 60%; */
+  height: 82px;
+  margin: 0 auto;
+}
+
+.tipos_de_flores .custom-carousel-track > * {
+  flex-shrink: 0;
+}
+
+.custom-carousel {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  margin: 0; /* Não precisa de auto margin se for 100% */
+  box-sizing: border-box; /* Garante que padding e borda não aumentem a largura */
+  padding: 0 40px;
+}
+
+.custom-carousel-track {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+  margin-left: -10px;
+}
+
+.custom-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  margin: 0 10px;
+  flex-shrink: 0;
+  width: 240px;
+  text-align: center;
+  padding: 10px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  transform: scale(0.75); /* cards "menores" por padrão */
+  opacity: 0.8; /* dá um efeito de desfoque */
+}
+
+.custom-card.active {
+  transform: scale(1); /* card central em destaque */
+  opacity: 1;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.custom-card img {
+  border-radius: 8px;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.custom-card h3 {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.transicao1 {
+  margin-top: -0.1rem;
+}
+
+/* Sobre nós 02 */
+
+.fundo-galho01 {
+  margin-top: -4rem;
+  display: flex;
+  justify-content: right;
+}
+
+.sobre_nos-02_info {
+  text-align: center;
+  padding: 16px;
+}
+
+.sobre_nos-02_info img {
+  width: 50vw;
+  margin: 2rem auto;
+}
+
+.sobre_nos-02_info p {
+  font-family: var(--fonte-texto);
+  line-height: 34px;
+  font-size: 20px;
+  margin-bottom: 4rem;
+}
+
+.sobre_nos-02_info a {
+  font-family: "Roboto";
+  font-weight: bold;
+  font-size: 20px;
+
+  padding: 20px 50px;
+  background-color: var(--roxo-claro);
+  border-radius: 30px;
+  color: #fff;
+}
+
+/* Nossos Clientes */
+
+.clientes-carousel {
+  text-align: center;
+  padding: 40px 0;
+  overflow: hidden;
+}
+
+.clientes-titulo {
+  line-height: 1.3;
+  font-family: var(--fonte-escrita);
+  font-size: 64px;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin-bottom: 30px;
+  color: var(--roxo);
+}
+
+.clientes-track {
+  display: flex;
+  transition: transform 0.8s ease-in-out;
+}
+
+.cliente-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 20px;
+}
+
+.cliente-logo img {
+  max-width: 100%;
+  height: auto;
+  transition: filter 0.3s;
+}
+
+/* =================================== */
+/* 💻 ESTILOS PARA TELAS GRANDES (DESKTOP) */
+/* =================================== */
+@media (min-width: 768px) {
+  /* 1. Ajuste no Contêiner Principal do Carrossel (Mais Vendidos/Buquês) */
+  .carousel-container {
+    /* Aumenta a largura total para exibir 3 ou 4 cards */
+    max-width: 1200px;
+    margin-top: 3rem;
+  }
+
+  /* 2. Ajuste na Largura e Altura dos Cards */
+  .card {
+    width: 300px !important;
+    height: auto; /* Aumenta um pouco a altura */
+  }
+
+  .card img {
+    width: 250px !important; /* Ajusta a imagem */
+    height: 325px !important; /* Aumenta a altura da imagem */
+  }
+
+  .card p {
+    display: none;
+  }
+
+  .carousel-track {
+    padding-left: 20px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .carousel-track a {
+    scroll-snap-align: start;
+  }
+
+  /* 4. Ajuste no Carrossel de Tipos de Flores */
+  .custom-carousel {
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .custom-carousel-track {
+    margin-top: 2rem;
+    /* 🛑 NOVO/CORRIGIDO: Garante padding simétrico para centralizar o primeiro/último item VISÍVEL */
+    padding-left: 30px;
+    padding-right: 30px;
+  }
+
+  /* 🛑 CORRIGIDO: Aplica a largura de 3 itens (33.33%) aqui no desktop */
+  .custom-carousel-track > * {
+    /* Largura para 3 itens (33.33%) com espaçamento. */
+    flex: 0 0 calc(33.33% - 20px);
+    max-width: calc(33.33% - 20px);
+    margin-right: 20px; /* Espaçamento entre os itens */
+  }
+
+  .custom-card {
+    /* Permite mais cards por linha visualmente */
+    width: 100%; /* Ajusta para preencher o 33.33% */
+    height: 450px;
+    transform: scale(0.9); /* Reduz o scale padrão */
+    margin: 0; /* Remove a margem horizontal fixa */
+  }
+
+  .custom-card.active {
+    transform: scale(1.1); /* Destaque maior */
+  }
+
+  .custom-card img {
+    width: 100%;
+    height: 375px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .carousel {
+    width: 80vw;
+    margin: 0 auto;
+  }
+
+  .sobre_nos_titulo {
+    margin-top: 2rem;
+    display: flex;
+  }
+
+  .sobre_nos_fonte {
+    margin-top: 6rem;
+    width: 60%;
+  }
+
+  .sobre_nos_tituloe img {
+    margin-top: 0;
+  }
+
+  .sobre_nos_info {
+    justify-content: space-around;
+  }
+
+  .sobre_nos_info-txt {
+    width: 45%;
+    display: block;
+  }
+
+  .sobre_nos-02 {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .fundo-galho01 {
+    width: 40%;
+  }
+
+  .sobre_nos-02_info {
+    width: 50%;
+    margin-left: 3rem;
+  }
+  .sobre_nos-02_info img {
+    width: 30vw;
+  }
+}
